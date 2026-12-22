@@ -72,8 +72,8 @@ const steps = [
   .how__pill-text { min-width: 0; overflow-wrap: anywhere; }
   .how__pill-text b { font-weight: 600; }
   .how__pill .key { min-width: 0; height: 1.75rem; font-size: var(--text-xs); }
-  .js .how__step { opacity: 0.45; }
-  .js .how__step.is-active { opacity: 1; border-color: var(--color-ink); }
+  :global(.js) .how__step { opacity: 0.67; }
+  :global(.js) .how__step.is-active { opacity: 1; border-color: var(--color-ink); }
   @media (prefers-reduced-motion: no-preference) {
     [data-step="1"] :global(.caret) { animation: blink var(--loop-blink) steps(1) infinite; }
   }
@@ -82,6 +82,6 @@ const steps = [
     .how__stage-wrap { order: 1; }
     .how__stage { position: static; }
     .how__list { gap: var(--space-xl); }
-    .js .how__step { opacity: 1; }
+    :global(.js) .how__step { opacity: 1; }
   }
 </style>
